@@ -1,5 +1,0 @@
-# packages.txt
-# Streamlit Cloud uses this to install system-level packages
-# (like apt-get packages on Linux)
-# For this project we don't need any special system packages,
-# but this file is good to have as a placeholder.

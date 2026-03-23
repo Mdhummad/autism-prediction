@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Outputs (model trains itself on cloud, no need to upload heavy .pkl files)
+# Comment out the lines below if you WANT to upload the pre-trained model
+outputs/best_model.pkl
+outputs/feature_names.pkl
+
+# Charts are regenerated automatically — optional to push
+# outputs/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
